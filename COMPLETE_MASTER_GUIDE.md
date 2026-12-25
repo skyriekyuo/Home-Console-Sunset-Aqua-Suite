@@ -19,3 +19,12 @@
 - **Original Xbox:** Softmod via **Rocky5** (`Endgame` exploit) + **XBMC4Gamers** (`E:\Games\` / `F:\Games\`); best picks: *Halo: Combat Evolved & Halo 2*, *Ninja Gaiden Black*, *Star Wars: KOTOR I & II*, *Jet Set Radio Future*, *Panzer Dragoon Orta*, *Burnout 3: Takedown*, *Splinter Cell: Chaos Theory*.
 - **Xbox 360 (`RGH3` + `Aurora`):** Install **Aurora Dashboard** + **DashLaunch** (`Nova` trainer engine for in-game cheats); best picks: *Halo 3 / ODST / Reach*, *Gears of War 1–3*, *Lost Odyssey*, *Blue Dragon*, *Forza Horizon*, *Red Dead Redemption*, *Ninja Gaiden II*, *Dead Space 1 & 2*, *Mass Effect trilogy*.
 - **SEGA Dreamcast (`GDEMU` + `OpenMenu`):** Format SD to `FAT32`, number folders `01/`–`99/`, and enable **CodeBreaker** cheats in OpenMenu; best picks: *Shenmue I & II*, *Skies of Arcadia*, *Grandia II*, *Jet Grind Radio*, *Soulcalibur*, *Marvel vs. Capcom 2*, *Crazy Taxi*, *Power Stone 2*, *Resident Evil: Code Veronica*, *Phantasy Star Online*.
+
+## 6. PlayStation 4 (`GoldHEN` + `PPPwn` / WebKit + `Itemzflow`)
+- **Firmware Support:** PS4 consoles on **Firmware 9.00 or lower** use a USB flash drive + browser WebKit host; PS4 consoles on **Firmware 9.03–11.00** use **`PPPwn`** over Ethernet (PC or Luckfox Pico auto-dongle) to inject **`GoldHEN`**.
+- **Setup & Cheats:** Place `goldhen.bin` on the root of a `FAT32`/`exFAT` USB drive for first boot (GoldHEN copies itself to internal HDD afterward), install **Itemzflow** + **GoldHEN Cheat Manager** (press **SHARE** in-game to toggle cheats), and disable Automatic System Updates in **Settings > System**.
+- **Best-Only Picks:** *Bloodborne* (60 FPS patch), *Ghost of Tsushima*, *God of War (2018)*, *The Last of Us Part II*, *Spider-Man*, *Persona 5 Royal*, *Shadow of the Colossus Remake*, *Horizon Zero Dawn*, *Uncharted 4*, *Monster Hunter World: Iceborne*, *Final Fantasy VII Remake*.
+
+## 7. Xbox One & Xbox Series X|S (`Microsoft Dev Mode` — 100% Ban-Safe)
+- **Setup:** Download the free **Xbox Dev Mode** app from the Microsoft Store on your Xbox One, Xbox One X, Xbox Series S, or Xbox Series X, activate your console in Developer Mode, and open the **Xbox Device Portal** IP address in your PC browser to install **RetroArch**, **XBSX2 (PS2)**, **Dolphin (GameCube/Wii)**, **DuckStation (PS1)**, and **PPSSPP (PSP)**.
+- **Storage:** Format an external USB 3.0 SSD/HDD to **NTFS**, run `.\scripts\deploy_home_console.ps1 -Console xboxone -Drive E:`, set full read/write permissions for `ALL APPLICATION PACKAGES` in Windows Properties > Security, and plug it into your Xbox.
