@@ -9,4 +9,3 @@ Read **[COMPLETE_MASTER_GUIDE.md](COMPLETE_MASTER_GUIDE.md)** for full step-by-s
 ## Quick Start
 .\scripts\deploy_home_console.ps1 -Console gamecube -Drive E: *(supports gamecube, wii, wiiu, ps2, ps3, ps4, ps5, xbox, xbox360, xboxone, dreamcast, or classic)*.
 
-- **[Support on Ko-fi (https://ko-fi.com/YOUR_KOFI_HANDLE)](https://ko-fi.com/YOUR_KOFI_HANDLE)**
