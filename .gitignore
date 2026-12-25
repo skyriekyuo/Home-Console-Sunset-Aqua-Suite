@@ -1,0 +1,15 @@
+﻿*.iso
+*.wbfs
+*.wux
+*.wua
+*.pkg
+*.xex
+*.god
+*.gdi
+*.cdi
+*.chd
+*.bin
+*.sav
+*.7z
+*.zip
+__pycache__/
