@@ -48,3 +48,4 @@
 - **Classic Cartridge & CD Consoles (`N64`, `SNES`, `NES`, `Genesis / Mega CD`, `PC Engine`, `Neo Geo`):** Use `.\scripts\deploy_home_console.ps1 -Console classic -Drive E:` to prepare clean `FAT32` SD layouts for **EverDrive**, **FXPAK Pro**, **Terraonion MODE / MegaSD**, and **MiSTer FPGA**.
 
 
+
