@@ -28,3 +28,21 @@
 ## 7. Xbox One & Xbox Series X|S (`Microsoft Dev Mode` — 100% Ban-Safe)
 - **Setup:** Download the free **Xbox Dev Mode** app from the Microsoft Store on your Xbox One, Xbox One X, Xbox Series S, or Xbox Series X, activate your console in Developer Mode, and open the **Xbox Device Portal** IP address in your PC browser to install **RetroArch**, **XBSX2 (PS2)**, **Dolphin (GameCube/Wii)**, **DuckStation (PS1)**, and **PPSSPP (PSP)**.
 - **Storage:** Format an external USB 3.0 SSD/HDD to **NTFS**, run `.\scripts\deploy_home_console.ps1 -Console xboxone -Drive E:`, set full read/write permissions for `ALL APPLICATION PACKAGES` in Windows Properties > Security, and plug it into your Xbox.
+
+## 8. Nintendo GameCube (`DOL-001` / `DOL-101` — `Swiss` + `PicoBoot` / `FlippyDrive` / `SD2SP2`)
+- **100% Working Methods:**
+  - **FlippyDrive (Solderless ODE):** Installs under the disc drive with zero soldering; loads `.iso`/`.rvz` backups directly from microSD into `CubeBoot` + `Swiss`.
+  - **PicoBoot + `SD2SP2` / `GC2SD`:** Raspberry Pi Pico boots **`Swiss`** (`ipl.dol` on `FAT32`/`exFAT` microSD) at power-on; supports virtual memory cards, forced `480p` progressive scan, and Action Replay / Gecko cheats (`cheats/<GameID>.txt`).
+  - **Save Game Exploit (Zero Hardware Mod):** Boot `Swiss` via a hacked memory card in *The Legend of Zelda: The Wind Waker*, *Super Smash Bros. Melee*, or *007: Agent Under Fire*.
+- **Best-Only Picks:** *The Legend of Zelda: The Wind Waker* & *Twilight Princess*, *Metroid Prime 1 & 2: Echoes*, *Super Smash Bros. Melee*, *Paper Mario: The Thousand-Year Door*, *F-Zero GX*, *Luigi's Mansion*, *Pikmin 1 & 2*, *Fire Emblem: Path of Radiance*, *Resident Evil 4*, *Eternal Darkness*, *Skies of Arcadia Legends*, *Mario Kart: Double Dash!!*, *Animal Crossing*.
+
+## 9. Original Xbox (`v1.0`–`v1.6` — `Rocky5` Softmod / `Cerbios` TSOP + 2 TB SATA Upgrade)
+- **100% Working Methods:**
+  - **Softmod (`Endgame` Exploit — Zero Opening Required):** Copy the `Endgame` save exploit to a USB flash drive (with an Xbox controller-to-USB adapter) and launch the Xbox Dashboard Memory menu to install **Rocky5 Xbox Softmodding Tool** + **XBMC4Gamers**.
+  - **Hardmod (`Cerbios` TSOP Flash or `Modxo` / `OpenXenium`):** Unlocks native `.cci` compressed ISO loading, `UDMA5` 80-wire IDE-to-SATA speed, and up to `16 TB` internal HDDs (`F:\Games\` and `G:\Games\`).
+  - **Insignia Online Revival:** Restores free Xbox Live 1.0 matchmaking and leaderboards on both softmodded and hardmodded consoles.
+- **Best-Only Picks:** *Halo: Combat Evolved* & *Halo 2*, *Ninja Gaiden Black*, *Star Wars: Knights of the Old Republic I & II*, *Jet Set Radio Future*, *Panzer Dragoon Orta*, *The Elder Scrolls III: Morrowind GOTY*, *Burnout 3: Takedown*, *Splinter Cell: Chaos Theory*, *Crimson Skies*, *Fable: The Lost Chapters*, *Psychonauts*, *Chronicles of Riddick: Escape from Butcher Bay*.
+
+## 10. PlayStation 5 (`etaHEN` + `Itemzflow`) & Classic Cartridge/CD Systems
+- **PlayStation 5 (Low-Firmware WebKit / BD-JB + `etaHEN`):** Uses `etaHEN` + `Itemzflow` on supported low-firmware PS5 consoles to run homebrew, PS4 `.pkg` titles, and external NVMe/USB backups.
+- **Classic Cartridge & CD Consoles (`N64`, `SNES`, `NES`, `Genesis / Mega CD`, `PC Engine`, `Neo Geo`):** Use `.\scripts\deploy_home_console.ps1 -Console classic -Drive E:` to prepare clean `FAT32` SD layouts for **EverDrive**, **FXPAK Pro**, **Terraonion MODE / MegaSD**, and **MiSTer FPGA**.
