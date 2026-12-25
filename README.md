@@ -10,3 +10,6 @@
 
 ## Disclaimer
 Contains zero copyrighted ROMs, ISOs, BIOS files, or encryption keys.
+
+## Complete Step-by-Step Guide, Cheats & Best-Only Games
+Read **[COMPLETE_MASTER_GUIDE.md](COMPLETE_MASTER_GUIDE.md)** for dummy-proof setup steps, cheat plugins, overclocking tips, and curated best-only game lists.
