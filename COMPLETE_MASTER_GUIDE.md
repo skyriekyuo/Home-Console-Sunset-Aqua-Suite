@@ -1,54 +1,62 @@
-﻿# Complete Home Console Guide (Wii, Wii U, PS2, PS3, Xbox / 360, Dreamcast)
-## 1. Nintendo Wii (`RVL-001` / `101`)
-- **Install:** Set DNS to `18.188.135.9` (str2hax) or use `wilbrand.donut.eu` (`LetterBomb`) to install **Homebrew Channel + BootMii + Priiloader**.
-- **Games & Cheats:** Put Wii `.wbfs` files in `USB:/wbfs/` and GameCube `.iso` files in `USB:/games/Title [ID]/game.iso`. Launch via **USB Loader GX** + **Nintendont** (turn on **Ocarina Cheats** in game settings and download `.gct` codes directly over Wi-Fi inside USB Loader GX).
-- **Best-Only Picks:** *Super Mario Galaxy 1 & 2*, *Zelda: Twilight Princess* & *Skyward Sword*, *Metroid Prime Trilogy*, *Xenoblade Chronicles*, *Donkey Kong Country Returns*, *Mario Kart Wii (CTGP-R)*, *Super Smash Bros. Brawl (Project+)*, *Fire Emblem: Radiant Dawn*, *Paper Mario: The Thousand-Year Door (GC)*, *F-Zero GX (GC)*.
-## 2. Nintendo Wii U (`Aroma` + `Bloopair` + `Pretendo`)
-- **Install:** Open Wii U Browser > visit `wiiuexploit.xyz` > launch **Aroma** + **PayloadLoader** (sets coldboot automatically).
-- **Controllers & Online:** Install **Bloopair** (pairs Switch Pro, PS4, PS5, and Xbox controllers natively) and **Inkay** (connects to **Pretendo** servers for *Splatoon* and *Mario Kart 8*).
-- **Best-Only Picks:** *Zelda: The Wind Waker HD* & *Twilight Princess HD*, *Xenoblade Chronicles X*, *Super Mario 3D World*, *Bayonetta 2*, *Pikmin 3*, *Yoshi's Woolly World*, *Donkey Kong Country: Tropical Freeze*.
-## 3. PlayStation 2 (`FMCB` / `FunTuna` + `OPL` + `MX4SIO`)
-- **Install:** Boot with a **FreeMcBoot (`FMCB`)** memory card (or **FunTuna** on `SCPH-9000x` Slims) and launch **OPL (`Open PS2 Loader`)** from a `MX4SIO` microSD adapter or internal SATA HDD (`DVD/` folder).
-- **Cheats:** Enable **Cheat Device / PS2RD** inside OPL Game Settings and place `<GameID>.cht` files inside `CHT/`.
-- **Best-Only Picks:** *Shadow of the Colossus*, *ICO*, *Metal Gear Solid 2 & 3: Subsistence*, *Final Fantasy X* & *XII: International Zodiac Job System*, *Kingdom Hearts II Final Mix*, *Persona 3 FES* & *Persona 4*, *God of War I & II*, *Devil May Cry 3: Special Edition*, *Jak & Daxter trilogy*, *Ratchet & Clank: Up Your Arsenal*, *Sly 2*, *Okami*, *Silent Hill 2*.
-## 4. PlayStation 3 (`Evilnat CFW` / `PS3HEN` + `webMAN MOD` + `Artemis`)
-- **Install:** Visit `ps3toolset.com` in the PS3 browser (`Flash Memory Patch`) and install **Evilnat Cobra CFW** (Fat & `20xx`/`21xx`/`early-25xx` Slim) or **PS3HEN** (late Slim & Super Slim), then install **webMAN MOD** + **Artemis PS3**.
-- **Cheats:** Launch **Artemis** before starting a game, pick your cheats, press **Start**, launch your game via **webMAN MOD**, and hold **START** in-game to attach cheats.
-- **Best-Only Picks:** *The Last of Us*, *Uncharted 2 & 3*, *Metal Gear Solid 4: Guns of the Patriots*, *Demon's Souls*, *God of War III*, *Infamous 1 & 2*, *Ratchet & Clank: A Crack in Time*, *LittleBigPlanet 2*, *Ni no Kuni*, *Red Dead Redemption*, *Nier*, *3D Dot Game Heroes*, *Puppeteer*.
-## 5. Original Xbox & Xbox 360 + SEGA Dreamcast
-- **Original Xbox:** Softmod via **Rocky5** (`Endgame` exploit) + **XBMC4Gamers** (`E:\Games\` / `F:\Games\`); best picks: *Halo: Combat Evolved & Halo 2*, *Ninja Gaiden Black*, *Star Wars: KOTOR I & II*, *Jet Set Radio Future*, *Panzer Dragoon Orta*, *Burnout 3: Takedown*, *Splinter Cell: Chaos Theory*.
-- **Xbox 360 (`RGH3` + `Aurora`):** Install **Aurora Dashboard** + **DashLaunch** (`Nova` trainer engine for in-game cheats); best picks: *Halo 3 / ODST / Reach*, *Gears of War 1–3*, *Lost Odyssey*, *Blue Dragon*, *Forza Horizon*, *Red Dead Redemption*, *Ninja Gaiden II*, *Dead Space 1 & 2*, *Mass Effect trilogy*.
-- **SEGA Dreamcast (`GDEMU` + `OpenMenu`):** Format SD to `FAT32`, number folders `01/`–`99/`, and enable **CodeBreaker** cheats in OpenMenu; best picks: *Shenmue I & II*, *Skies of Arcadia*, *Grandia II*, *Jet Grind Radio*, *Soulcalibur*, *Marvel vs. Capcom 2*, *Crazy Taxi*, *Power Stone 2*, *Resident Evil: Code Veronica*, *Phantasy Star Online*.
+# Complete Master Deployment, Fail-Safe & Bypass Guide
 
-## 6. PlayStation 4 (`GoldHEN` + `PPPwn` / WebKit + `Itemzflow`)
-- **Firmware Support:** PS4 consoles on **Firmware 9.00 or lower** use a USB flash drive + browser WebKit host; PS4 consoles on **Firmware 9.03–11.00** use **`PPPwn`** over Ethernet (PC or Luckfox Pico auto-dongle) to inject **`GoldHEN`**.
-- **Setup & Cheats:** Place `goldhen.bin` on the root of a `FAT32`/`exFAT` USB drive for first boot (GoldHEN copies itself to internal HDD afterward), install **Itemzflow** + **GoldHEN Cheat Manager** (press **SHARE** in-game to toggle cheats), and disable Automatic System Updates in **Settings > System**.
-- **Best-Only Picks:** *Bloodborne* (60 FPS patch), *Ghost of Tsushima*, *God of War (2018)*, *The Last of Us Part II*, *Spider-Man*, *Persona 5 Royal*, *Shadow of the Colossus Remake*, *Horizon Zero Dawn*, *Uncharted 4*, *Monster Hunter World: Iceborne*, *Final Fantasy VII Remake*.
+Covers all three execution paths across MultiConsole-PowerShell-Suite, SAGA-CT-Ubuntu-iOS, Classic-ODE-Flashcart-Suite, Home-Console-Sunset-Aqua-Suite, Switch-Sunset-Aqua-Suite, PSVita-Sunset-Aqua-Suite, PSP-Sunset-Aqua-Suite, Universal-Retro-Modern-Suite, and skyriekyuo.
 
-## 7. Xbox One & Xbox Series X|S (`Microsoft Dev Mode` — 100% Ban-Safe)
-- **Setup:** Download the free **Xbox Dev Mode** app from the Microsoft Store on your Xbox One, Xbox One X, Xbox Series S, or Xbox Series X, activate your console in Developer Mode, and open the **Xbox Device Portal** IP address in your PC browser to install **RetroArch**, **XBSX2 (PS2)**, **Dolphin (GameCube/Wii)**, **DuckStation (PS1)**, and **PPSSPP (PSP)**.
-- **Storage:** Format an external USB 3.0 SSD/HDD to **NTFS**, run `.\scripts\deploy_home_console.ps1 -Console xboxone -Drive E:`, set full read/write permissions for `ALL APPLICATION PACKAGES` in Windows Properties > Security, and plug it into your Xbox.
+---
 
-## 8. Nintendo GameCube (`DOL-001` / `DOL-101` — `Swiss` + `PicoBoot` / `FlippyDrive` / `SD2SP2`)
-- **100% Working Methods:**
-  - **FlippyDrive (Solderless ODE):** Installs under the disc drive with zero soldering; loads `.iso`/`.rvz` backups directly from microSD into `CubeBoot` + `Swiss`.
-  - **PicoBoot + `SD2SP2` / `GC2SD`:** Raspberry Pi Pico boots **`Swiss`** (`ipl.dol` on `FAT32`/`exFAT` microSD) at power-on; supports virtual memory cards, forced `480p` progressive scan, and Action Replay / Gecko cheats (`cheats/<GameID>.txt`).
-  - **Save Game Exploit (Zero Hardware Mod):** Boot `Swiss` via a hacked memory card in *The Legend of Zelda: The Wind Waker*, *Super Smash Bros. Melee*, or *007: Agent Under Fire*.
-- **Best-Only Picks:** *The Legend of Zelda: The Wind Waker* & *Twilight Princess*, *Metroid Prime 1 & 2: Echoes*, *Super Smash Bros. Melee*, *Paper Mario: The Thousand-Year Door*, *F-Zero GX*, *Luigi's Mansion*, *Pikmin 1 & 2*, *Fire Emblem: Path of Radiance*, *Resident Evil 4*, *Eternal Darkness*, *Skies of Arcadia Legends*, *Mario Kart: Double Dash!!*, *Animal Crossing*.
+## Pre-Flight Storage Requirements (Path A)
 
-## 9. Original Xbox (`v1.0`–`v1.6` — `Rocky5` Softmod / `Cerbios` TSOP + 2 TB SATA Upgrade)
-- **100% Working Methods:**
-  - **Softmod (`Endgame` Exploit — Zero Opening Required):** Copy the `Endgame` save exploit to a USB flash drive (with an Xbox controller-to-USB adapter) and launch the Xbox Dashboard Memory menu to install **Rocky5 Xbox Softmodding Tool** + **XBMC4Gamers**.
-  - **Hardmod (`Cerbios` TSOP Flash or `Modxo` / `OpenXenium`):** Unlocks native `.cci` compressed ISO loading, `UDMA5` 80-wire IDE-to-SATA speed, and up to `16 TB` internal HDDs (`F:\Games\` and `G:\Games\`).
-  - **Insignia Online Revival:** Restores free Xbox Live 1.0 matchmaking and leaderboards on both softmodded and hardmodded consoles.
-- **Best-Only Picks:** *Halo: Combat Evolved* & *Halo 2*, *Ninja Gaiden Black*, *Star Wars: Knights of the Old Republic I & II*, *Jet Set Radio Future*, *Panzer Dragoon Orta*, *The Elder Scrolls III: Morrowind GOTY*, *Burnout 3: Takedown*, *Splinter Cell: Chaos Theory*, *Crimson Skies*, *Fable: The Lost Chapters*, *Psychonauts*, *Chronicles of Riddick: Escape from Butcher Bay*.
+| Platform | Required Filesystem | Partition & Cluster Rules |
+| :--- | :--- | :--- |
+| 3DS | FAT32 | MBR partition table; 32 KB cluster size (64 KB for 128 GB+ cards). |
+| Switch | FAT32 or exFAT | MBR; FAT32 caps single files at 4 GB (use DBI MTP/HTTP for larger titles). |
+| Xbox | NTFS | Grants ALL APPLICATION PACKAGES (S-1-15-2-1) read/execute via icacls. |
+| PlayStation | exFAT (PS2 OPL 1.2.0+ / PS4 / PS5) | MBR, single primary partition. PS4/PS5 cannot mount NTFS. |
+| VitaPSP | exFAT (SD2Vita) / FAT32 (PSP) | Flash zzBlank.img before formatting SD2Vita microSD cards to exFAT. |
+| RetroSD | FAT32 or exFAT | ROM partition (TF2 on dual-card handhelds, EASYROMS/ROMS on single-card). |
+| niche | FAT32 | MBR required for Dreamcast GDEMU, Saturn SAROO/Fenrir, PS1 xStation, Flipper Zero. |
 
-## 10. PlayStation 5 (`etaHEN` + `Itemzflow`) & Classic Cartridge/CD Systems
-- **PlayStation 5 (Low-Firmware WebKit / BD-JB + `etaHEN`):** Uses `etaHEN` + `Itemzflow` on supported low-firmware PS5 consoles to run homebrew, PS4 `.pkg` titles, and external NVMe/USB backups.
-- **Classic Cartridge & CD Consoles (`N64`, `SNES`, `NES`, `Genesis / Mega CD`, `PC Engine`, `Neo Geo`):** Use `.\scripts\deploy_home_console.ps1 -Console classic -Drive E:` to prepare clean `FAT32` SD layouts for **EverDrive**, **FXPAK Pro**, **Terraonion MODE / MegaSD**, and **MiSTer FPGA**.
+---
 
+## Path A: Standard SD Card / USB Drive Transfer (Windows fastload)
 
+1. Insert your console microSD card or external USB drive into your Windows PC and confirm the drive letter.
+2. Run fastload (or fastload -Platform 3DS, Switch, Xbox, PlayStation, VitaPSP, RetroSD, or niche) in PowerShell (Admin for Xbox).
+3. Safely eject the drive and complete the console-side finalization step:
+   - **3DS:** Run custom-install-finalize in Homebrew Launcher to install tickets/seeds and consume cifinish.bin (3DSBank manages 300-title slots).
+   - **Switch:** Boot Atmosphere via hekate, open DBI -> Browse SD Card, mark files with X, and press A -> Start install.
+   - **Xbox:** Plug NTFS USB drive into Xbox (choose Media if prompted) and point RetroArch / XBSX2 / Dolphin to E:\Games\.
+   - **PlayStation:** Set BDM Start Mode to Auto and Default Menu to BDM Games in OPL (Save Changes) on PS2, or install root .pkg files (Base -> Update -> DLC) via GoldHEN / etaHEN Package Installer on PS4/PS5.
+   - **VitaPSP:** In VitaShell, press Triangle -> Refresh livearea and Refresh license database for NoNpDrm titles in ux0:app/ (or press Cross on .vpk files); PSP .iso/.cso files in ms0:/ISO/ load immediately on XMB.
+   - **RetroSD:** Boot your handheld and run Start -> Game Settings -> Update Games Lists (ArkOS/Batocera/Knulli) or Select -> Refresh all roms (OnionOS).
+   - **niche (ODEs & Flipper Zero):** Run GDMENUCardManager (Save Changes) before ejecting for GDEMU; SAROO / Fenrir, xStation, and Flipper Zero index staged files on boot (use Settings -> Storage -> Unmount SD Card on Flipper Zero).
 
+---
 
+## Path B: Fail-Safe Bypass (When USB Drives, SD Readers, or Partitions Fail)
 
+When a console rejects a USB drive, an SD reader breaks, a file exceeds 4 GB on FAT32, or Windows cannot read a Linux EXT4 SD partition, deploy over Wi-Fi hotspot or USB-C OTG via SAGA-CT-Ubuntu-iOS (HTTP :8080 / FTP :2121):
 
+- **3DS (Broken SD Reader):** Push .cia files over Wi-Fi via ftpd (port 5000) to sdmc:/cias/ or stream via FBI Remote Install (http://PHONE_IP:8080/3ds/) and install in FBI.
+- **Switch (FAT32 > 4 GB or Unreadable SD):** Stream over USB-C via DBI -> Run MTP Responder or push over Wi-Fi via DBI HTTP Server; inject hekate/fusee over USB-C OTG WebUSB.
+- **Xbox (Unreadable USB or UWP Apps):** Upload .appx/.msixvc packages via Xbox Device Portal (https://XBOX_IP:11443 in Dev Mode) and transfer ROMs over Durango FTP (port 21) or Windows SMB.
+- **PlayStation (Unreadable USB / Slow PS2 USB 1.1):** Stream PS2 ISOs over Ethernet via OPL ETH/SMB, or host WebKit exploits on Ubuntu-iOS (port 8080), inject goldhen.bin/etaHEN.bin via netcat (port 9090/9021), and push PS4/PS5 .pkg files via Remote Package Installer (port 12800) or GoldHEN FTP (port 2121).
+- **VitaPSP (Broken SD2Vita / No PC):** Host offline HENlo / VitaDeploy on Ubuntu-iOS (port 8080), and press Select in VitaShell for direct USB or FTP (port 1337) transfers followed by Refresh livearea.
+- **RetroSD (Locked Linux EXT4 SD Partition):** Push ROMs over Wi-Fi from Ubuntu-iOS via Samba or SFTP (port 22), then run Update Games Lists.
+- **niche (Flipper Zero Without SD Reader):** Push .sub/.nfc/.ir/.txt assets over USB-C OTG or Bluetooth via the Flipper mobile app.
+
+---
+
+## Path C: Patched & Unjailbreakable Console Bypasses (When a Console Refuses Jailbreaks)
+
+When a console is on patched firmware or hardware that refuses standard jailbreaks, use these alternate entry points:
+
+- **Xbox Series X|S & One (No Retail Jailbreak):** Activate official Xbox Dev Mode, open Xbox Device Portal (https://XBOX_IP:11443), and deploy RetroArch / XBSX2 / Dolphin (.appx/.msixvc) + Durango FTP over Wi-Fi.
+- **Patched Switch (Mariko V2 / Lite / OLED):** Use a hardware Picofly RP2040 glitch chip for Atmosphere CFW, or stage verified XCI + certificate sets onto a microSD card for a MIG Switch game-card emulator.
+- **PS4 & PS5 (Browser / WebKit Patched):** Burn a signed BD-JB (Blu-ray Java) disc to trigger userland/kernel chains without WebKit or USB drives, or use a resigned Lua save-game entry point.
+- **Unmodded PS2 (No Modchip / No FMCB Card):** Boot FreeDVDBoot from a burned DVD-R to launch uLaunchELF, install FreeMcBoot / FunTuna to a memory card, and stream ISOs over OPL SMB.
+- **3DS & PS Vita (Blocked Browser / PSN Nag):** Use MSET9 via System Settings -> Data Management on 3DS (11.17.0-50), or host HENlo + VitaDeploy locally on SAGA-CT Ubuntu-iOS (port 8080) for Vita 3.65-3.74.
+- **iOS Jailbreak & Sideload Mesh:**
+  - **A7-A11 (iPhone 5s - X):** Forward USB via usbipd (Windows) or USB-C OTG (Ubuntu-iOS), bootstrap palera1n, install OpenSSH, and push .deb tweaks/ROMs over Wi-Fi SSH.
+  - **A12-A16 (iOS 15.0 - 16.6.1):** Persist TrollStore + Dopamine, enable OpenSSH, and push .deb packages or ROMs over SSH/HTTP.
+  - **iPhone 15 / 16 / 17 (iOS 17.0+):** Sideload RetroArch / DolphiniOS / Folium over Wi-Fi via SideStore + Ubuntu-iOS local anisette daemon and enable JIT via local loopback VPN.
