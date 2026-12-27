@@ -1,3 +1,13 @@
+# Home-Console-Sunset-Aqua-Suite
+
+> **Home console automation mesh for Xbox Dev Mode (11443), PS4 GoldHEN (9090), and PS2 OPL SMB streaming.**
+
+- **Live Multi-Theme Web Portal:** [https://skyriekyuo.github.io/Home-Console-Sunset-Aqua-Suite/](https://skyriekyuo.github.io/Home-Console-Sunset-Aqua-Suite/)
+- **Step-by-Step Setup Guide:** [STEP_BY_STEP_GUIDE.md](./STEP_BY_STEP_GUIDE.md)
+- **Included UI Themes:** iOS Dark Glass | Sunset Aqua | J.A.R.V.I.S. Spatial | Ubuntu Linux | AquaBlue 3DS
+
+---
+
 ![HOME CONSOLE SUITE Banner](assets/banner.svg)
 
 # Home-Console-Sunset-Aqua-Suite
